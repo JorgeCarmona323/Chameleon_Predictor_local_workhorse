@@ -10,6 +10,7 @@
 !data/reference_set.csv
 !data/config.json
 !data/hits_ortho_batch.csv
+!data/10_nonhits_Hu_request/nonhits_batch.csv
 !results/.gitkeep
 
 # Jupyter checkpoints

@@ -11,6 +11,8 @@
 !data/config.json
 !data/hits_ortho_batch.csv
 !data/10_nonhits_Hu_request/nonhits_batch.csv
+!data/20261125/20261125.csv
+!data/20261125/nonhits_batch_11_20.csv
 !results/.gitkeep
 
 # Jupyter checkpoints

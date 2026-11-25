@@ -1,0 +1,11 @@
+hl_id,name,charge,run,smiles
+11,NH-11,0,1,C#CCCC(=O)N[C@H]1CSCc2ccccc2CSC[C@@H](C(N)=O)NC(=O)C[C@@H](c2cccc3ccccc23)NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@H](Cc2ccccc2)N(C)C1=O
+12,NH-12,0,1,C#CCCC(=O)N[C@H]1CSCc2ccccc2CSC[C@@H](C(N)=O)NC(=O)[C@H](Cc2ccccc2)NC(=O)CN(C)C(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@H]([C@@H](C)CC)NC1=O
+13,NH-13,0,1,C#CCCC(=O)N[C@H]1CSCc2ccccc2CSC[C@@H](C(N)=O)NC(=O)C[C@H](O)[C@H](CC2CCCCC2)NC(=O)[C@@H](CC(C)C)N(C)C(=O)[C@@H]2CCCN2C(=O)[C@@H]([C@H](C)O)NC1=O
+14,NH-14,0,1,C#CCCC(=O)N[C@H]1CSCc2ccccc2CSC[C@@H](C(N)=O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](COC)NC(=O)[C@@H]2CCCN(C2)C(=O)[C@H](C)NC1=O
+15,NH-15,0,1,C#CCCC(=O)N[C@H]1CSCc2ccccc2CSC[C@@H](C(N)=O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](C)NC(=O)[C@@H]2CCN2C(=O)[C@H]([C@@H](C)O)NC1=O
+16,NH-16,0,1,C#CCCC(=O)N[C@H]1CSCc2ccccc2CSC[C@@H](C(N)=O)NC(=O)[C@H](Cc2c[nH]c3ccccc23)NC(=O)[C@H](COC)NC(=O)CNC(=O)[C@@H](CO)NC1=O
+17,NH-17,0,1,C#CCCC(=O)N[C@H]1CSCc2ccccc2CSC[C@@H](C(N)=O)NC(=O)[C@H](CC(C)C)NC(=O)[C@H](Cc2ccccc2)N(C)C(=O)[C@@H]2CCCN(C2)C(=O)[C@H](C)NC1=O
+18,NH-18,0,1,C#CCCC(=O)N[C@H]1CSCc2ccccc2CSC[C@@H](C(N)=O)NC(=O)C[C@H](O)[C@H](CC2CCCCC2)NC(=O)[C@@H]([C@H](C)O)NC(=O)[C@@H]2C[C@@H](O)CN2C(=O)[C@@H](CC(C)C)N(C)C1=O
+19,NH-19,0,1,C#CCCC(=O)N[C@H]1CSCc2ccccc2CSC[C@@H](C(N)=O)NC(=O)[C@H](Cc2ccccc2)NC(=O)[C@@H](Cc2ccccc2)NC(=O)[C@@H]2C[C@@H](F)CN2C(=O)[C@H](CC(C)C)N(C)C1=O
+20,NH-20,0,1,C#CCCC(=O)N[C@H]1CSCc2ccccc2CSC[C@@H](C(N)=O)NC(=O)C[C@H](c2ccco2)NC(=O)[C@@H](CO)NC(=O)CN(C)C(=O)CN(C)C1=O

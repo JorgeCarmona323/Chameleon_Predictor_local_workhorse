@@ -24,6 +24,15 @@
 # 2 molecules (lokey_3252, lokey_3418) overlap the earlier lokey_pilot run (its B
 # cross-scaffold PC/NC anchors) -- skip-done logic below will reuse those results.
 #
+# TWO-BATCH ROLLOUT (2026-12-23, PI request to start smaller): submit by index range via
+# `sbatch --array=...` on the command line (overrides the #SBATCH --array default above).
+#   Batch 1 (24 mol: 12 most-permeable + 12 least-permeable, rows 0-11 are the MOST
+#   extreme top picks; rows 25-36 are low-permeable, all tied at the -10.00 floor so any
+#   12 of them are equally extreme):
+#     sbatch --array=0-11,25-36%3 experiments/cycpeptmpdb_calibration/scripts/crest_fe_lokey_exploratory_slurm.sh
+#   Batch 2 (remaining 26: 13 top + 13 low), once batch 1 looks good:
+#     sbatch --array=12-24,37-49%3 experiments/cycpeptmpdb_calibration/scripts/crest_fe_lokey_exploratory_slurm.sh
+#
 # Method: CREST GFN2 sampling, water + chloroform + hexane (crest_engine default
 #         solvent_pairs). CPCM-X GFN2 single points, water reference ->
 #         dG_transfer(water->chcl3) AND (water->hexane). 3D descriptors computed
